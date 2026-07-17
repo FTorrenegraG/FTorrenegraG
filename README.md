@@ -67,6 +67,21 @@ Senior Ruby on Rails Engineer with 9+ years of experience building and scaling b
     - Delivered small web applications end-to-end as an independent freelancer, taking individual clients from idea to working product.
     - Technologies: **Ruby on Rails**, AngularJS.
 
+### Personal Projects:
+Two multi-tenant SaaS platforms I design and build outside of client work (not public yet — pre-launch, so named generically below):
+
+1. **Multi-tenant SaaS — Scheduling & Booking Platform** (solo project, 2026 — Present)
+   - Building a multi-tenant SaaS for scheduling, bookings, and customer management for service-based businesses.
+   - Focus & vision: data model and tenant isolation designed to be industry-agnostic from day one, so the same core can serve different verticals without a rewrite.
+   - Challenges overcome: true multi-tenant data isolation enforced at the database layer instead of scoped queries; a modern Rails 8 stack that deliberately avoids Redis to cut infrastructure surface and cost; a Docker-first workflow guaranteeing environment parity before code ships.
+   - Stack: Ruby on Rails 8, PostgreSQL 16 (native Row-Level Security), Hotwire + Tailwind CSS (no Node build tooling), Solid Queue/Cache/Cable (no Redis), Devise, Pundit, ActiveAdmin.
+
+2. **Multi-tenant SaaS — Organization & Volunteer Management** (2025 — Present)
+   - Building a multi-tenant SaaS for organization and volunteer management: role-based scheduling, event assignments, and self-service volunteer portals.
+   - Focus & vision: generalized domain model so the platform isn't locked to one type of organization, with per-tenant feature flags letting it evolve without touching core code.
+   - Challenges overcome: a smart assignment engine that checks role matching and availability conflicts automatically; console-session auditing and 2FA for admin accountability; a full security posture (static analysis, dependency auditing, rate limiting) as a small-team effort.
+   - Stack: Ruby on Rails 8, PostgreSQL 16 (RLS), RBAC, Tailwind CSS, Docker + Kamal, RSpec/FactoryBot/Capybara, Brakeman, bundler-audit, rack-attack, PaperTrail.
+
 ### Education:
 - Engineer’s Degree, Computer Engineering, Universidad del Norte, Barranquilla, Colombia | January 2012 — December 2016
 

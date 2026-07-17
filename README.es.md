@@ -67,6 +67,21 @@ Senior Ruby on Rails Engineer con más de 9 años de experiencia construyendo y 
     - Entregué aplicaciones web pequeñas de principio a fin como freelance independiente, llevando a clientes individuales desde la idea hasta el producto funcionando.
     - Tecnologías: **Ruby on Rails**, AngularJS.
 
+### Proyectos Personales:
+Dos plataformas SaaS multi-tenant que diseño y construyo fuera del trabajo con clientes (aún no públicas — preproducción, por eso se mencionan de forma genérica):
+
+1. **SaaS Multi-tenant — Plataforma de Agenda y Reservas** (proyecto propio, 2026 — Presente)
+   - Construyendo un SaaS multi-tenant de agenda, reservas y gestión de clientes para negocios de servicios.
+   - Foco y visión: modelo de datos y aislamiento de tenants diseñado para ser agnóstico de industria desde el día uno, de modo que el mismo core pueda servir distintos verticales sin reescribirse.
+   - Desafíos superados: aislamiento real de datos multi-tenant a nivel de base de datos en vez de queries con scope; un stack moderno de Rails 8 que evita Redis deliberadamente para reducir superficie de infraestructura y costo; un flujo Docker-first que garantiza paridad de entornos antes de que el código llegue a producción.
+   - Stack: Ruby on Rails 8, PostgreSQL 16 (Row-Level Security nativo), Hotwire + Tailwind CSS (sin build tooling de Node), Solid Queue/Cache/Cable (sin Redis), Devise, Pundit, ActiveAdmin.
+
+2. **SaaS Multi-tenant — Gestión de Organización y Voluntarios** (2025 — Presente)
+   - Construyendo un SaaS multi-tenant para gestión organizacional y de voluntarios: asignación por roles, programación de eventos y portales de autogestión para voluntarios.
+   - Foco y visión: modelo de dominio generalizado para que la plataforma no quede atada a un solo tipo de organización, con feature flags por tenant que permiten evolucionar sin tocar el core.
+   - Desafíos superados: un motor de asignación inteligente que verifica coincidencia de roles y conflictos de disponibilidad automáticamente; auditoría de sesiones de consola y 2FA para accountability de administradores; una postura de seguridad completa (análisis estático, auditoría de dependencias, rate limiting) como esfuerzo de equipo pequeño.
+   - Stack: Ruby on Rails 8, PostgreSQL 16 (RLS), RBAC, Tailwind CSS, Docker + Kamal, RSpec/FactoryBot/Capybara, Brakeman, bundler-audit, rack-attack, PaperTrail.
+
 ### Educación:
 - Ingeniería de Sistemas, Universidad del Norte, Barranquilla, Colombia | Enero 2012 — Diciembre 2016
 

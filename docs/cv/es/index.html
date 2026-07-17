@@ -152,6 +152,35 @@
         </ul>
       </section>
 
+      <h3>Proyectos Personales</h3>
+      <p>Dos plataformas SaaS multi-tenant que diseño y construyo fuera del trabajo con clientes (aún no públicas, por eso se mencionan de forma genérica).</p>
+
+      <section class="job">
+        <div class="job-header">
+          <div class="job-title">SaaS Multi-tenant — Plataforma de Agenda y Reservas (proyecto propio)</div>
+          <div class="job-date">2026 - Presente</div>
+        </div>
+        <ul>
+          <li>SaaS multi-tenant de agenda, reservas y gestión de clientes para negocios de servicios.</li>
+          <li>Foco y visión: modelo de datos y aislamiento de tenants agnóstico de industria desde el día uno.</li>
+          <li>Desafíos superados: aislamiento real de datos multi-tenant a nivel de base de datos; stack moderno de Rails 8 sin Redis; flujo Docker-first que garantiza paridad de entornos.</li>
+          <li>Stack: Ruby on Rails 8, PostgreSQL 16 (RLS), Hotwire + Tailwind CSS, Solid Queue/Cache/Cable, Devise, Pundit, ActiveAdmin.</li>
+        </ul>
+      </section>
+
+      <section class="job">
+        <div class="job-header">
+          <div class="job-title">SaaS Multi-tenant — Gestión de Organización y Voluntarios</div>
+          <div class="job-date">2025 - Presente</div>
+        </div>
+        <ul>
+          <li>SaaS multi-tenant para gestión organizacional y de voluntarios: asignación por roles, eventos y portales de autogestión.</li>
+          <li>Foco y visión: modelo de dominio generalizado con feature flags por tenant para no quedar atado a un solo tipo de organización.</li>
+          <li>Desafíos superados: motor de asignación inteligente con verificación de roles y disponibilidad; auditoría de sesiones y 2FA para administradores; postura de seguridad completa (Brakeman, bundler-audit, rack-attack).</li>
+          <li>Stack: Ruby on Rails 8, PostgreSQL 16 (RLS), RBAC, Tailwind CSS, Docker + Kamal, RSpec/FactoryBot/Capybara.</li>
+        </ul>
+      </section>
+
       <h3>Tecnologías Clave</h3>
       <p>
         Ruby, Ruby on Rails, Sinatra, Elixir, PostgreSQL, PostgreSQL multi-tenant, Sidekiq, Redis, Karafka, Docker, Heroku, AWS,

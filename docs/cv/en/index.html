@@ -152,6 +152,35 @@
         </ul>
       </section>
 
+      <h3>Personal Projects</h3>
+      <p>Two multi-tenant SaaS platforms I design and build outside of client work (not public yet — named generically below).</p>
+
+      <section class="job">
+        <div class="job-header">
+          <div class="job-title">Multi-tenant SaaS — Scheduling &amp; Booking Platform (Solo project)</div>
+          <div class="job-date">2026 - Present</div>
+        </div>
+        <ul>
+          <li>Multi-tenant SaaS for scheduling, bookings, and customer management for service-based businesses.</li>
+          <li>Focus &amp; vision: data model and tenant isolation designed to be industry-agnostic from day one.</li>
+          <li>Challenges overcome: true multi-tenant data isolation at the database layer; a modern Rails 8 stack that avoids Redis entirely; a Docker-first workflow guaranteeing environment parity.</li>
+          <li>Stack: Ruby on Rails 8, PostgreSQL 16 (RLS), Hotwire + Tailwind CSS, Solid Queue/Cache/Cable, Devise, Pundit, ActiveAdmin.</li>
+        </ul>
+      </section>
+
+      <section class="job">
+        <div class="job-header">
+          <div class="job-title">Multi-tenant SaaS — Organization &amp; Volunteer Management</div>
+          <div class="job-date">2025 - Present</div>
+        </div>
+        <ul>
+          <li>Multi-tenant SaaS for organization and volunteer management: role-based scheduling, event assignments, self-service volunteer portals.</li>
+          <li>Focus &amp; vision: generalized domain model with per-tenant feature flags so the platform isn't locked to one type of organization.</li>
+          <li>Challenges overcome: smart assignment engine checking role matching and availability conflicts; console-session auditing and 2FA for admin accountability; full security posture (Brakeman, bundler-audit, rack-attack).</li>
+          <li>Stack: Ruby on Rails 8, PostgreSQL 16 (RLS), RBAC, Tailwind CSS, Docker + Kamal, RSpec/FactoryBot/Capybara.</li>
+        </ul>
+      </section>
+
       <h3>Core Technologies</h3>
       <p>
         Ruby, Ruby on Rails, Sinatra, Elixir, PostgreSQL, Multi-tenant PostgreSQL, Sidekiq, Redis, Karafka, Docker, Heroku, AWS,
