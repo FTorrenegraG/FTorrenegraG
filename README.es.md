@@ -9,18 +9,19 @@ Senior Software Engineer y Ruby on Rails Tech Lead con más de 9 años entregand
 
 ### Experiencia Laboral:
 1. **Senior Ruby on Rails Engineer**, Lone Wolf, Remoto | Enero 2023 — Presente
-   - Soy responsable de una cartera de microservicios Ruby on Rails en producción, con contribuciones en más de una docena de servicios del ecosistema de la organización, y ownership sostenido de los tres de mayor actividad.
-   - Mi rol también incluye responsabilidades orientadas a DevOps, especialmente el mantenimiento de múltiples aplicaciones en Heroku y el soporte a la confiabilidad operativa entre entornos.
+   - Proveo dirección técnica sobre una cartera de microservicios Ruby on Rails y su arquitectura de servicios en producción, con contribuciones en más de una docena de servicios del ecosistema de la organización, y ownership sostenido y responsabilidad de code review sobre los tres de mayor actividad.
+   - Responsable de operaciones orientadas a DevOps y CI/CD, además de monitoreo, para múltiples aplicaciones Heroku, incluyendo turnos de on-call y respuesta a incidentes, enfocado en despliegues sin downtime y alta disponibilidad de servicio entre entornos.
    - Mantengo y hago cumplir estándares de calidad de código (RuboCop) en cinco microservicios, manteniendo reglas de estilo y análisis estático consistentes en toda la organización.
-   - Lideré cuatro migraciones mayores de versión de Ruby/Rails en microservicios de producción entre 2023 y 2026, incluyendo saltos entre versiones mayores de Rails (5.2 → 7.x) y una migración completa de stack de plataforma en Heroku — todo sin interrupción de servicio.
-   - Refactoricé rutas de procesamiento de datos de alto volumen — reemplazando consultas masivas `IN (...)` por joins adecuados e introduciendo batch processing en servicios de procesamiento de eventos y campañas — para reducir la carga de base de datos y el uso de memoria.
+   - Lideré cuatro migraciones mayores de versión de Ruby/Rails en microservicios de producción entre 2023 y 2026, incluyendo un salto a Ruby 3.x y Rails 7 con migraciones de base de datos a nivel de ActiveRecord, y una migración completa de stack de plataforma en Heroku — todo sin interrupción de servicio.
+   - Refactoricé rutas de procesamiento de datos de alto volumen — eliminando patrones N+1 y reemplazando consultas masivas `IN (...)` por joins — mejorando la optimización de queries y reduciendo la carga de base de datos y el uso de memoria.
+   - Construí y mantengo background jobs (Sidekiq) y colas de mensajes (Karafka/Kafka) para procesar datos de eventos y campañas de forma confiable a escala.
    - Logros: Lideré cuatro migraciones mayores de Ruby/Rails (incluyendo un salto de Rails 5.2→7.x) en microservicios de producción durante tres años, además de una migración completa de stack de plataforma en Heroku — todo sin interrupción de servicio.
    - Tecnologías: **Ruby**, **Ruby on Rails**, Travis CI, Salesforce (vía Restforce), Sinatra, **Elixir**, **PostgreSQL**, Sidekiq, Redis, **Heroku**, entre otras.
 
 2. **Tech Lead (Engagement Estratégico)**, Skydropx, Remoto | Julio 2025 — Marzo 2026
-   - Lideré un engagement estratégico de duración definida, enfocado en ejecución de ingeniería, dirección técnica y habilitación de equipos.
+   - Lideré un engagement estratégico de duración definida, enfocado en ejecución de ingeniería, dirección técnica y habilitación de equipos, corriendo ceremonias Agile/Scrum (sprints, standups, retros) para impulsar la entrega.
    - Recuperé un equipo con resultados inconsistentes, estableciendo un ritmo de entrega más saludable, estándares de ejecución claros y mayor accountability.
-   - Trabajé de forma cercana con Engineering Managers para alinear decisiones técnicas con prioridades de negocio y compromisos del roadmap.
+   - Trabajé de forma cercana con Engineering Managers en decisiones de diseño de sistemas y roadmap cross-funcional, alineando la dirección técnica con las prioridades de negocio.
    - Mentoreé developers que luego asumieron posiciones de Tech Lead en otros equipos.
    - Implementé flujos de trabajo asistidos por AI para documentación técnica, pruebas unitarias y resolución de ofensas de linter/Sorbet, mejorando velocidad y calidad.
    - Lideré iniciativas técnicas de alta complejidad con un enfoque horizontal y colaborativo, fortaleciendo el ownership del equipo.
@@ -72,7 +73,8 @@ Dos plataformas SaaS multi-tenant que diseño y construyo fuera del trabajo con 
 
 1. **SaaS Multi-tenant — Plataforma de Agenda y Reservas** (proyecto propio, 2026 — Presente)
    - Construyendo un SaaS multi-tenant de agenda, reservas y gestión de clientes para negocios de servicios.
-   - Foco y visión: modelo de datos y aislamiento de tenants diseñado para ser agnóstico de industria desde el día uno, de modo que el mismo core pueda servir distintos verticales sin reescribirse.
+   - Diseñé un modelo de datos multi-tenant escalable y agnóstico de industria, con aislamiento de tenants mediante PostgreSQL Row-Level Security y ActiveRecord, de modo que el mismo core pueda servir distintos verticales sin reescribirse.
+   - Diseñé y documenté APIs RESTful y front-ends con Hotwire (Turbo/Stimulus), respaldados por pruebas automatizadas (RSpec/Capybara/FactoryBot) para proteger la cobertura de tests en cada release.
    - Desafíos superados: aislamiento real de datos multi-tenant a nivel de base de datos en vez de queries con scope; un stack moderno de Rails 8 que evita Redis deliberadamente para reducir superficie de infraestructura y costo; un flujo Docker-first que garantiza paridad de entornos antes de que el código llegue a producción.
    - Stack: Ruby on Rails 8, PostgreSQL 16 (Row-Level Security nativo), Hotwire + Tailwind CSS (sin build tooling de Node), Solid Queue/Cache/Cable (sin Redis), Devise, Pundit, ActiveAdmin.
 

@@ -9,18 +9,19 @@ Senior Software Engineer and Ruby on Rails Tech Lead with 9+ years shipping and 
 
 ### Employment History:
 1. **Senior Ruby on Rails Engineer**, Lone Wolf, Remote | January 2023 — Present
-   - Own and maintain a portfolio of production Ruby on Rails microservices, contributing across more than a dozen services in the org's ecosystem, with sustained ownership of the three highest-activity ones.
-   - My role also includes DevOps-oriented responsibilities, especially maintaining multiple Heroku applications and supporting operational reliability across environments.
+   - Provide technical leadership across a portfolio of production Ruby on Rails microservices and service architecture, contributing across more than a dozen services in the org's ecosystem, with sustained ownership and code review responsibility for the three highest-activity ones.
+   - Own DevOps-oriented CI/CD operations and monitoring for multiple Heroku applications, including on-call rotations and incident response, focused on zero-downtime deployments and highly available service delivery across environments.
    - Maintain and enforce linting/code-quality standards (RuboCop) across five microservices, keeping style and static-analysis rules consistent org-wide.
-   - Led four major Ruby/Rails version upgrades on production microservices between 2023 and 2026, including jumps across multiple major Rails versions (5.2 → 7.x) and a full platform-stack migration on Heroku — all without service interruption.
-   - Refactored high-volume data processing paths — replacing large bulk `IN (...)` queries with proper joins and introducing batch processing for event and campaign-processing services — to reduce database load and memory footprint.
+   - Led four major Ruby/Rails version upgrades on production microservices between 2023 and 2026, including a jump to Ruby 3.x and Rails 7 with full ActiveRecord-level database migrations, and a full platform-stack migration on Heroku — all without service interruption.
+   - Refactored high-volume data processing paths — eliminating N+1 query patterns and replacing bulk `IN (...)` queries with joins — improving query optimization and reducing database load and memory footprint.
+   - Built and maintained background jobs (Sidekiq) and message queues (Karafka/Kafka) to process event and campaign data reliably at scale.
    - Achievements: Led four major Ruby/Rails version upgrades (including a Rails 5.2→7.x jump) across production microservices over three years, plus a full Heroku platform-stack migration — all with zero service interruption.
    - Technologies: **Ruby**, **Ruby on Rails**, Travis CI, Salesforce (via Restforce), Sinatra, **Elixir**, **PostgreSQL**, Sidekiq, Redis, **Heroku**, and more.
 
 2. **Tech Lead (Strategic Engagement)**, Skydropx, Remote | July 2025 — March 2026
-   - Led a fixed-term strategic engagement focused on engineering execution, technical direction, and team enablement.
+   - Led a fixed-term strategic engagement focused on engineering execution, technical direction, and team enablement, running Agile/Scrum ceremonies (sprints, standups, retros) to drive delivery.
    - Turned around a team with inconsistent results by introducing a healthier delivery cadence, clear execution standards, and stronger accountability.
-   - Partnered closely with Engineering Managers to align technical decisions with business priorities and roadmap commitments.
+   - Partnered closely with Engineering Managers on system design and cross-functional roadmap decisions, aligning technical direction with business priorities.
    - Mentored developers who later transitioned into Tech Lead roles in other teams.
    - Implemented AI-assisted workflows for technical documentation, unit testing, and linter/Sorbet offense resolution to improve speed and code quality.
    - Led high-complexity technical initiatives through a collaborative, horizontal leadership model that increased ownership across the team.
@@ -72,7 +73,8 @@ Two multi-tenant SaaS platforms I design and build outside of client work (not p
 
 1. **Multi-tenant SaaS — Scheduling & Booking Platform** (solo project, 2026 — Present)
    - Building a multi-tenant SaaS for scheduling, bookings, and customer management for service-based businesses.
-   - Focus & vision: data model and tenant isolation designed to be industry-agnostic from day one, so the same core can serve different verticals without a rewrite.
+   - Designed a scalable, industry-agnostic multi-tenant data model, enforcing tenant isolation with PostgreSQL Row-Level Security and ActiveRecord, so the same core can serve different verticals without a rewrite.
+   - Designed and documented RESTful APIs and Hotwire (Turbo/Stimulus) front-ends, backed by automated testing (RSpec/Capybara/FactoryBot) to protect test coverage on every release.
    - Challenges overcome: true multi-tenant data isolation enforced at the database layer instead of scoped queries; a modern Rails 8 stack that deliberately avoids Redis to cut infrastructure surface and cost; a Docker-first workflow guaranteeing environment parity before code ships.
    - Stack: Ruby on Rails 8, PostgreSQL 16 (native Row-Level Security), Hotwire + Tailwind CSS (no Node build tooling), Solid Queue/Cache/Cable (no Redis), Devise, Pundit, ActiveAdmin.
 

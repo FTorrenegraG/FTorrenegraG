@@ -39,11 +39,12 @@
           <div class="job-date">Enero 2023 - Presente</div>
         </div>
         <ul>
-          <li>Ownership de una cartera de microservicios en producción, con responsabilidad sostenida de los tres de mayor actividad.</li>
-          <li>Responsabilidades orientadas a DevOps en aplicaciones Heroku y confiabilidad operativa.</li>
-          <li>Lideré cuatro migraciones mayores de Ruby/Rails (2023-2026), incluyendo un salto entre versiones mayores de Rails (5.2 → 7.x) y una migración completa de stack en Heroku, sin interrupción de servicio.</li>
+          <li>Proveo dirección técnica sobre una cartera de microservicios y su arquitectura de servicios en producción, con ownership sostenido y responsabilidad de code review sobre los tres de mayor actividad.</li>
+          <li>Responsable de operaciones orientadas a DevOps y CI/CD, además de monitoreo, en aplicaciones Heroku, incluyendo turnos de on-call y respuesta a incidentes, enfocado en despliegues sin downtime y alta disponibilidad de servicio.</li>
+          <li>Lideré cuatro migraciones mayores de Ruby/Rails (2023-2026), incluyendo un salto a Ruby 3.x y Rails 7 con migraciones de base de datos a nivel de ActiveRecord, y una migración completa de stack en Heroku, sin interrupción de servicio.</li>
           <li>Mantengo estándares de calidad de código (RuboCop) en cinco microservicios.</li>
-          <li>Refactoricé rutas de datos de alto volumen — batch processing y joins en vez de consultas IN masivas — para reducir la carga de base de datos.</li>
+          <li>Refactoricé rutas de datos de alto volumen — eliminando patrones N+1 y usando joins en vez de consultas IN masivas — mejorando la optimización de queries y reduciendo la carga de base de datos.</li>
+          <li>Construí y mantengo background jobs (Sidekiq) y colas de mensajes (Karafka/Kafka) para procesar datos de eventos y campañas de forma confiable a escala.</li>
         </ul>
       </section>
 
@@ -53,9 +54,9 @@
           <div class="job-date">Julio 2025 - Marzo 2026</div>
         </div>
         <ul>
-          <li>Lideré un engagement de duración definida para elevar ejecución de ingeniería y habilitación del equipo.</li>
+          <li>Lideré un engagement de duración definida para elevar ejecución de ingeniería y habilitación del equipo, corriendo ceremonias Agile/Scrum (sprints, standups, retros) para impulsar la entrega.</li>
           <li>Recuperé un equipo con resultados inconsistentes mediante estándares claros y mayor accountability.</li>
-          <li>Trabajé con Engineering Managers para alinear decisiones técnicas con prioridades de negocio.</li>
+          <li>Trabajé con Engineering Managers en decisiones de diseño de sistemas y roadmap cross-funcional, alineando la dirección técnica con las prioridades de negocio.</li>
           <li>Implementé flujos asistidos por AI para documentación, pruebas unitarias y ofensas de linter/Sorbet.</li>
           <li>Mentoreé developers que luego asumieron roles de Tech Lead en otros equipos.</li>
         </ul>
@@ -164,7 +165,8 @@
         </div>
         <ul>
           <li>SaaS multi-tenant de agenda, reservas y gestión de clientes para negocios de servicios.</li>
-          <li>Foco y visión: modelo de datos y aislamiento de tenants agnóstico de industria desde el día uno.</li>
+          <li>Diseñé un modelo de datos multi-tenant escalable y agnóstico de industria, con aislamiento de tenants mediante PostgreSQL Row-Level Security y ActiveRecord.</li>
+          <li>Diseñé y documenté APIs RESTful y front-ends con Hotwire (Turbo/Stimulus), respaldados por pruebas automatizadas (RSpec/Capybara/FactoryBot) para proteger la cobertura de tests en cada release.</li>
           <li>Desafíos superados: aislamiento real de datos multi-tenant a nivel de base de datos; stack moderno de Rails 8 sin Redis; flujo Docker-first que garantiza paridad de entornos.</li>
           <li>Stack: Ruby on Rails 8, PostgreSQL 16 (RLS), Hotwire + Tailwind CSS, Solid Queue/Cache/Cable, Devise, Pundit, ActiveAdmin.</li>
         </ul>
