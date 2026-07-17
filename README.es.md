@@ -5,7 +5,7 @@
 **Acceso Rápido:** [CV Web (ES)](https://ftorrenegrag.github.io/FTorrenegraG/cv/es/) | [CV Web (EN)](https://ftorrenegrag.github.io/FTorrenegraG/cv/en/) | [Formulario de contacto](https://forms.gle/b7iDE7fTMTki6ciy9)
 
 ### Perfil:
-Senior Ruby on Rails Engineer con más de 9 años de experiencia construyendo y escalando sistemas backend en producción. Me especializo en modernizar servicios legacy en Rails, mejorar confiabilidad y performance, y liderar la ejecución técnica con equipos multifuncionales. Combino desarrollo de aplicaciones con responsabilidades prácticas de DevOps en entornos basados en Heroku, siempre con foco en mantenibilidad, calidad de código e impacto en el negocio.
+Senior Software Engineer y Ruby on Rails Tech Lead con más de 9 años entregando y escalando sistemas backend en producción. Hago dos cosas especialmente bien. Primero, modernizo servicios legacy en Rails que otros equipos temen tocar — cuatro actualizaciones mayores de Ruby/Rails y una migración completa de stack en Heroku, entregadas sin downtime. Segundo, elevo el nivel de los ingenieros a mi alrededor — recuperé un equipo con bajo rendimiento y mentoreé desarrolladores que llegaron a ser Tech Leads. Combino ingeniería de aplicaciones sólida con ownership práctico de DevOps, y fuera del trabajo con clientes diseño y construyo plataformas SaaS multi-tenant de principio a fin. Busco crecer hacia un rol de Tech Lead donde pueda hacerme cargo de problemas técnicos difíciles y elevar a todo el equipo conmigo.
 
 ### Experiencia Laboral:
 1. **Senior Ruby on Rails Engineer**, Lone Wolf, Remoto | Enero 2023 — Presente
