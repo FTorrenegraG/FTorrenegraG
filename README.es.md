@@ -1,93 +1,79 @@
-# Felix A Torrenegra Gamarra
-## Senior Ruby on Rails Engineer | Colombia
-**Idioma / Language:** Español (este archivo) | [English](./README.md)
-**Contacto:** [LinkedIn](https://www.linkedin.com/in/felix-a-t-46b80a123/)
-**Acceso Rápido:** [CV Web (ES)](https://ftorrenegrag.github.io/FTorrenegraG/cv/es/) | [CV Web (EN)](https://ftorrenegrag.github.io/FTorrenegraG/cv/en/) | [Formulario de contacto](https://forms.gle/b7iDE7fTMTki6ciy9)
+# Felix A. Torrenegra Gamarra
+## Ingeniero Senior de Software | Ruby on Rails y Sistemas de IA · Colombia (Remoto)
 
-### Perfil:
-Senior Software Engineer y Ruby on Rails Tech Lead con más de 9 años entregando y escalando sistemas backend en producción. Hago dos cosas especialmente bien. Primero, modernizo servicios legacy en Rails que otros equipos temen tocar — cuatro actualizaciones mayores de Ruby/Rails y una migración completa de stack en Heroku, entregadas sin downtime. Segundo, elevo el nivel de los ingenieros a mi alrededor — recuperé un equipo con bajo rendimiento y mentoreé desarrolladores que llegaron a ser Tech Leads. Combino ingeniería de aplicaciones sólida con ownership práctico de DevOps, y fuera del trabajo con clientes diseño y construyo plataformas SaaS multi-tenant de principio a fin. Busco crecer hacia un rol de Tech Lead donde pueda hacerme cargo de problemas técnicos difíciles y elevar a todo el equipo conmigo.
+**Idioma / Language:** Español (este archivo) | [English](./README.md)  
+**Enlaces:** [LinkedIn](https://www.linkedin.com/in/felix-a-t-46b80a123/) | [Ankora (En Producción)](https://ankorafinance.com) | [Formulario de contacto](https://forms.gle/b7iDE7fTMTki6ciy9)  
+**CV Web:** [CV (ES)](https://ftorrenegrag.github.io/FTorrenegraG/cv/es/) | [CV (EN)](https://ftorrenegrag.github.io/FTorrenegraG/cv/en/)
 
-### Experiencia Laboral:
-1. **Senior Ruby on Rails Engineer**, Lone Wolf, Remoto | Enero 2023 — Presente
-   - Proveo dirección técnica sobre una cartera de microservicios Ruby on Rails y su arquitectura de servicios en producción, con contribuciones en más de una docena de servicios del ecosistema de la organización, y ownership sostenido y responsabilidad de code review sobre los tres de mayor actividad.
-   - Responsable de operaciones orientadas a DevOps y CI/CD, además de monitoreo, para múltiples aplicaciones Heroku, incluyendo turnos de on-call y respuesta a incidentes, enfocado en despliegues sin downtime y alta disponibilidad de servicio entre entornos.
-   - Mantengo y hago cumplir estándares de calidad de código (RuboCop) en cinco microservicios, manteniendo reglas de estilo y análisis estático consistentes en toda la organización.
-   - Lideré cuatro migraciones mayores de versión de Ruby/Rails en microservicios de producción entre 2023 y 2026, incluyendo un salto a Ruby 3.x y Rails 7 con migraciones de base de datos a nivel de ActiveRecord, y una migración completa de stack de plataforma en Heroku — todo sin interrupción de servicio.
-   - Refactoricé rutas de procesamiento de datos de alto volumen — eliminando patrones N+1 y reemplazando consultas masivas `IN (...)` por joins — mejorando la optimización de queries y reduciendo la carga de base de datos y el uso de memoria.
-   - Construí y mantengo background jobs (Sidekiq) y colas de mensajes (Karafka/Kafka) para procesar datos de eventos y campañas de forma confiable a escala.
-   - Logros: Lideré cuatro migraciones mayores de Ruby/Rails (incluyendo un salto de Rails 5.2→7.x) en microservicios de producción durante tres años, además de una migración completa de stack de plataforma en Heroku — todo sin interrupción de servicio.
-   - Tecnologías: **Ruby**, **Ruby on Rails**, Travis CI, Salesforce (vía Restforce), Sinatra, **Elixir**, **PostgreSQL**, Sidekiq, Redis, **Heroku**, entre otras.
+---
 
-2. **Tech Lead (Engagement Estratégico)**, Skydropx, Remoto | Julio 2025 — Marzo 2026
-   - Lideré un engagement estratégico de duración definida, enfocado en ejecución de ingeniería, dirección técnica y habilitación de equipos, corriendo ceremonias Agile/Scrum (sprints, standups, retros) para impulsar la entrega.
-   - Recuperé un equipo con resultados inconsistentes, estableciendo un ritmo de entrega más saludable, estándares de ejecución claros y mayor accountability.
-   - Trabajé de forma cercana con Engineering Managers en decisiones de diseño de sistemas y roadmap cross-funcional, alineando la dirección técnica con las prioridades de negocio.
-   - Mentoreé developers que luego asumieron posiciones de Tech Lead en otros equipos.
-   - Implementé flujos de trabajo asistidos por AI para documentación técnica, pruebas unitarias y resolución de ofensas de linter/Sorbet, mejorando velocidad y calidad.
-   - Lideré iniciativas técnicas de alta complejidad con un enfoque horizontal y colaborativo, fortaleciendo el ownership del equipo.
-   - Logros: Aceleré la ejecución del roadmap mediante ownership más claro, prácticas de ingeniería más sólidas y mejor coordinación cross-funcional.
-   - Tecnologías: **Ruby on Rails**, **Vanilla JS**, **ViewComponent**, **TypeScript**, **Vite**, **Docker**, **Karafka**, **Redis**, **PostgreSQL** (multi-tenant), **Semaphore CI**, **AWS**, **Sidekiq**, CI/CD, integraciones API.
+### Perfil
 
-3. **Full-Stack Software Engineer (Ruby on Rails & Vue.js)**, BairesDev, Remoto, Medellín, Colombia | Octubre 2021 — Octubre 2022
-   - Ingeniero full-stack para una compañía de seguros de vida, con ownership de principio a fin: desde requerimientos del PO, pasando por planificación con el PM, hasta el código en producción.
-   - Tomé una aplicación preproductiva y la llevé a producción — vendió sus primeras pólizas durante mi gestión — mientras entregaba integraciones con proveedores externos que abarcaban desde gestión operativa hasta flujos sistémicos centrales.
-   - Tecnologías: **Ruby on Rails**, **VueJS**, Vue3, Tailwind CSS, Capybara, Rspec, Sidekiq, Redis, Active-admin, Storybook.
+Ingeniero Senior de Software y Backend (Ruby on Rails) con más de 9 años diseñando, modernizando y escalando sistemas en producción. Tengo experiencia comprobada liderando modernizaciones de Rails legacy sin tiempo de inactividad (cuatro actualizaciones mayores de Ruby/Rails en microservicios de producción), optimizando cargas de alto volumen en PostgreSQL y SQL, y ejerciendo como Tech Lead en la recuperación de un equipo — mentoreando a un desarrollador hacia un rol de Tech Lead. Diseño y opero de forma independiente una plataforma en producción con Rails 8 e IA (Cloudflare Workers AI, apps nativas iOS/Android y CI/CD automatizado).
 
-4. **Lead Web Developer**, Secretaría de Cultura, Patrimonio y Turismo de Barranquilla, Remoto, Medellín, Colombia | Marzo 2021 — Diciembre 2022
-   - Lideré el equipo de desarrollo que construyó y opera una plataforma administrativa y educativa de cara al ciudadano, con ownership completo como back-end developer: arquitectura, entrega de funcionalidades y estándares de buenas prácticas.
-   - Hice crecer y sostuve una plataforma que hoy sirve a aproximadamente 150,000 usuarios (estudiantes, docentes y administradores) de forma continua desde 2017.
-   - Tecnologías: **Ruby on Rails**, Sidekiq, AWS S3, ActiveAdmin, AngularJS, Bootstrap.
+---
 
-5. **Mid-Level Full-Stack Developer**, Teravision Technologies, Remoto - Medellín, Colombia | Mayo 2021 — Octubre 2021
-   - Me incorporé para modernizar ARC, el producto de Versapay construido sobre una plataforma legacy en Ruby on Rails, entregando optimizaciones que la hicieron notablemente más efectiva y confiable.
-   - Tecnologías: Docker, **RSpec**, Cucumber, **Ruby on Rails**, JavaScript, HTML, CSS.
+### Experiencia
 
-6. **Mid-Level Backend Developer (Ruby on Rails)**, Team International, Remoto - Medellín, Colombia | Septiembre 2020 — Mayo 2021
-   - Fui responsable del desarrollo backend para IndigoAg, optimizando APIs en producción e integrando servicios de AWS, Docker y CircleCI en el pipeline de despliegue.
-   - Tecnologías: **Ruby on Rails**, **AWS**, Docker, Circle CI.
+1. **Ingeniero Senior de Ruby on Rails — Lone Wolf Technologies** · *Ene 2023 – Presente · Remoto*
+   - Asumo la propiedad técnica end-to-end, code review y entrega autónoma de funcionalidades en un portafolio de microservicios Rails en producción, actuando como responsable principal y tomador de decisiones de arquitectura en los tres servicios de mayor actividad dentro de un equipo reducido de microservicios.
+   - Lideré cuatro actualizaciones mayores de Ruby/Rails en producción (2023–2026), migrando microservicios legacy de Ruby 2.x y Rails 5.x a Ruby 3.x y Rails 7 con migraciones completas de ActiveRecord y cero tiempo de inactividad.
+   - Refactoricé rutas de SQL y procesamiento de datos de alto volumen — eliminando consultas N+1 y reemplazando consultas masivas `IN(...)` por joins — reduciendo la carga de base de datos y el consumo de memoria.
+   - Construyo y mantengo background jobs con Sidekiq para cargas de eventos y campañas; gestiono CI/CD, monitoreo en Heroku, guardias on-call y estándares de RuboCop en cinco microservicios.
+   - *Stack:* Ruby, Ruby on Rails, Sinatra, Elixir, PostgreSQL, SQL, Sidekiq, Redis, Salesforce (Restforce), Heroku.
 
-7. **Backend Developer**, Koombea, Barranquilla, Colombia | Junio 2018 — Septiembre 2020
-   - Diseñé y estimé backends robustos y eficientes en **RoR** para múltiples proyectos de clientes, colaborando a diario con front-end, QA, mobile, product managers y technical leads.
-   - Proyecto más relevante: construí el backend de una plataforma de e-commerce para una empresa líder de muebles en Colombia, que llegó a vender en todas las principales ciudades del país.
-   - Tecnologías: **Sidekiq**, Pundit, JWT, Devise, AASM, ActiveAdmin, Shopify, ActionCable.
+2. **Tech Lead (Asesoría Part-Time) — Skydropx** · *Jul 2025 – Mar 2026 · Remoto*
+   - Lideré una asesoría part-time para un equipo de 5 ingenieros, asumiendo la dirección técnica, ejecución de ingeniería y cadencia Agile/Scrum para recuperar entregas inconsistentes hacia un ritmo predecible.
+   - Colaboré con Engineering Managers en diseño de sistemas y decisiones de roadmap, alineando la arquitectura con las prioridades del negocio.
+   - Mentoreé a un desarrollador del equipo que posteriormente ascendió a rol de Tech Lead.
+   - Introduje flujos de trabajo asistidos por IA para documentación técnica, generación de pruebas unitarias y resolución de RuboCop/Sorbet.
+   - *Stack:* Ruby on Rails, PostgreSQL (multi-tenant), ViewComponent, TypeScript, Vite, Docker, Kafka (Karafka), Message Queues, Redis, Sidekiq, Sorbet, AWS, Semaphore CI.
 
-8. **Lead Web Developer**, Fundacion Carnaval SA - Secretaría de Cultura, Patrimonio y Turismo de Barranquilla, Barranquilla, Colombia | Noviembre 2018 — Noviembre 2019
-   - Lideré el desarrollo de una plataforma administrativa que da a los ciudadanos un único flujo para postularse y hacer seguimiento a becas y premios culturales, desde la postulación hasta los resultados.
-   - Tecnologías: **Ruby on Rails**, Sidekiq, AWS S3, ActiveAdmin, AngularJS, Bootstrap.
+3. **Ingeniero Full-Stack (Ruby on Rails y Vue.js) — BairesDev** · *Oct 2021 – Oct 2022 · Remoto*
+   - Lideré la entrega end-to-end desde requisitos del PO hasta lanzamiento para una plataforma de seguros de vida que vendió sus primeras pólizas durante mi gestión, incluyendo integraciones con proveedores externos.
+   - *Stack:* Ruby on Rails, Vue 3, Tailwind CSS, RSpec, Capybara, FactoryBot, Sidekiq, Redis, ActiveAdmin, Storybook.
 
-9. **Web Developer**, Fundacion Selseh - Secretaría de Cultura, Patrimonio y Turismo de Barranquilla, Barranquilla, Colombia | Enero 2017 — Noviembre 2020
-   - Lideré al equipo de desarrollo durante el ciclo completo de nuevas plataformas administrativas, implementando buenas prácticas en todos los frentes de trabajo.
-   - Logros: Construcción de una plataforma robusta para postulaciones y becas artísticas del programa EDA, incluyendo consulta de notas, cuestionarios, compartición de documentos y aulas virtuales.
-   - Tecnologías: **Ruby on Rails**, Sidekiq, AWS S3, ActiveAdmin, AngularJS, Bootstrap.
+4. **Ingeniero Full-Stack (Mid-Level) — Teravision Technologies** · *May 2021 – Oct 2021 · Remoto*
+   - Modernicé la plataforma legacy en Ruby on Rails ARC de Versapay, mejorando su confiabilidad y mantenibilidad.
+   - *Stack:* Ruby on Rails, RSpec, Docker, JavaScript.
 
-10. **Web Developer**, Universidad del Norte, Barranquilla, Colombia | Enero 2016 — Diciembre 2016
-   - Construí y entregué nuevas aplicaciones educativas de principio a fin para el personal docente, y capacité directamente a los profesores en su uso.
-   - Tecnologías: AngularJS, **Ruby on Rails**.
+5. **Ingeniero Backend (Mid-Level, Ruby on Rails) — TEAM International** · *Sep 2020 – May 2021 · Remoto*
+   - Fui responsable del desarrollo backend de IndigoAg, optimizando APIs en producción e integrando AWS, Docker y CircleCI en los pipelines de despliegue.
+   - *Stack:* Ruby on Rails, PostgreSQL, AWS, Docker, CircleCI.
 
-11. **Freelance Web Developer**, Barranquilla, Colombia | Enero 2015 — Diciembre 2015
-    - Entregué aplicaciones web pequeñas de principio a fin como freelance independiente, llevando a clientes individuales desde la idea hasta el producto funcionando.
-    - Tecnologías: **Ruby on Rails**, AngularJS.
+6. **Desarrollador Backend — Koombea** · *Jun 2018 – Sep 2020 · Barranquilla, Colombia*
+   - Diseñé y entregué backends en Rails para múltiples clientes, destacando el e-commerce de una mueblería líder en Colombia con operación en las principales ciudades del país.
+   - *Stack:* Ruby on Rails, Sidekiq, Pundit, JWT, Devise, AASM, Shopify, ActionCable.
 
-### Proyectos Personales:
-Dos plataformas SaaS multi-tenant que diseño y construyo fuera del trabajo con clientes (aún no públicas — preproducción, por eso se mencionan de forma genérica):
+7. **Experiencia Anterior y Asesoría** · *Ene 2015 – Dic 2022 · Remoto y Colombia*
+   - **Líder de Desarrollo Web y Asesor Técnico Externo — Secretaría de Cultura, Patrimonio y Turismo de Barranquilla** (*Ene 2017 – Jun 2018 Tiempo Completo; Jul 2018 – Dic 2022 Contratista Externo vía fundaciones aliadas*): Construí y mantuve una plataforma administrativa y educativa en Rails (~150.000 usuarios desde 2017) y un portal de becas culturales; como asesor, contraté y mentoreé a un ingeniero in situ mientras lideraba el levantamiento de requerimientos técnicos y la revisión de lanzamientos.
+   - **Desarrollador Web — Universidad del Norte y Freelance** (*Ene 2015 – Dic 2016*): Desarrollé aplicaciones web educativas en Rails para docentes universitarios.
 
-1. **SaaS Multi-tenant — Plataforma de Agenda y Reservas** (proyecto propio, 2026 — Presente)
-   - Construyendo un SaaS multi-tenant de agenda, reservas y gestión de clientes para negocios de servicios.
-   - Diseñé un modelo de datos multi-tenant escalable y agnóstico de industria, con aislamiento de tenants mediante PostgreSQL Row-Level Security y ActiveRecord, de modo que el mismo core pueda servir distintos verticales sin reescribirse.
-   - Diseñé y documenté APIs RESTful y front-ends con Hotwire (Turbo/Stimulus), respaldados por pruebas automatizadas (RSpec/Capybara/FactoryBot) para proteger la cobertura de tests en cada release.
-   - Desafíos superados: aislamiento real de datos multi-tenant a nivel de base de datos en vez de queries con scope; un stack moderno de Rails 8 que evita Redis deliberadamente para reducir superficie de infraestructura y costo; un flujo Docker-first que garantiza paridad de entornos antes de que el código llegue a producción.
-   - Stack: Ruby on Rails 8, PostgreSQL 16 (Row-Level Security nativo), Hotwire + Tailwind CSS (sin build tooling de Node), Solid Queue/Cache/Cable (sin Redis), Devise, Pundit, ActiveAdmin.
+---
 
-2. **SaaS Multi-tenant — Gestión de Organización y Voluntarios** (2025 — Presente)
-   - Construyendo un SaaS multi-tenant para gestión organizacional y de voluntarios: asignación por roles, programación de eventos y portales de autogestión para voluntarios.
-   - Foco y visión: modelo de dominio generalizado para que la plataforma no quede atada a un solo tipo de organización, con feature flags por tenant que permiten evolucionar sin tocar el core.
-   - Desafíos superados: un motor de asignación inteligente que verifica coincidencia de roles y conflictos de disponibilidad automáticamente; auditoría de sesiones de consola y 2FA para accountability de administradores; una postura de seguridad completa (análisis estático, auditoría de dependencias, rate limiting) como esfuerzo de equipo pequeño.
-   - Stack: Ruby on Rails 8, PostgreSQL 16 (RLS), RBAC, Tailwind CSS, Docker + Kamal, RSpec/FactoryBot/Capybara, Brakeman, bundler-audit, rack-attack, PaperTrail.
+### Proyectos
 
-### Educación:
-- Ingeniería de Sistemas, Universidad del Norte, Barranquilla, Colombia | Enero 2012 — Diciembre 2016
+**Ankora — Finanzas Personales e Ingesta con IA ([ankorafinance.com](https://ankorafinance.com))** · *En Producción · 2026 – Presente*  
+*Plataforma Multi-Tenant de autoría propia · Web/PWA, iOS y Android*
 
-### Habilidades:
-- **Ruby**, **Ruby on Rails**, PostgreSQL, MySQL, **RSpec**, Sidekiq, Redis, VueJS, Vue3, Capybara, Jtest, AngularJS, JavaScript, Bootstrap, HTML & CSS, AWS, Heroku, Jira, Git, Linux y Mac.
-- Inglés profesional.
-- Español nativo.
+- Diseñé y opero en producción una plataforma multi-tenant en Rails 8.1 / Ruby 4.0 (preview interactivo en landing y beta privada) en 4 superficies desplegables (Web/PWA, Cloudflare Worker, iOS en App Store y APK firmado en Android), aplicando PostgreSQL Row-Level Security forzado en **35+ tablas**, **70+ columnas cifradas con AES-256-GCM** (HKDF-SHA256), digests HMAC con clave, OAuth 2.0 / WebAuthn Passkeys / MFA (TOTP), revocación/revinculación por dispositivo y rate limiting.
+- Construí un pipeline resiliente de ingesta de 5 canales con soporte para **10+ emisores financieros y billeteras** (push nativo iOS/Android, atajos de iOS, Gmail, Telegram y extractos PDF) con un **presupuesto determinista L1 de 50 ms** y **Cloudflare Workers** como frontera de seguridad en el borde (peticiones firmadas HMAC, nonces anti-replay en KV y rotación de credenciales en dos fases sin downtime).
+- Implementé extracción multimodal con LLMs y reconocimiento adaptativo de patrones multibancarios en **Cloudflare Workers AI** (Whisper speech-to-text, Llama Vision OCR y extracción JSON estructurada) con anonimización fail-closed de PII antes de inferencia, detección determinista de conflictos de emisor, deduplicación entre canales y colas human-in-the-loop.
+- Respaldé la operación en producción con **más de 7.500 pruebas automatizadas** en el monorepo (Minitest en Rails, Cloudflare Worker, iOS y Android), monitoreo en Sentry, Architecture Decision Records (ADRs), pruebas de sistema móviles con Chrome DevTools Protocol (CDP), compuertas automáticas de privacidad/clasificación en CI y runners propios de CI/CD con despliegues web continuos y lanzamientos móviles automatizados (App Store y APK firmado).
+- *Stack:* Ruby 4.0, Rails 8.1, PostgreSQL (RLS), Solid Queue, Hotwire, Tailwind CSS v4, Cloudflare Workers y Workers AI, R2, Heroku, Sentry, Minitest, GitHub Actions, REST `/api/v1`.
+
+---
+
+### Tecnologías Principales
+
+- **Backend y Datos:** Ruby, Ruby on Rails, Sinatra, Elixir, PostgreSQL (RLS, optimización SQL), Sidekiq, Solid Queue, Background Jobs, Redis, Kafka (Karafka), Message Queues, APIs REST, Sorbet, Salesforce (Restforce).
+- **IA y Automatización:** Cloudflare Workers AI, extracción estructurada con LLMs, Whisper speech-to-text, Vision OCR, PII redaction, guardrails deterministas, flujos human-in-the-loop, flujos multiagente asistidos por IA (Claude Code, Gemini / Antigravity), sincronización de contexto agnóstica y revisión cruzada entre modelos.
+- **Frontend y Móvil:** Hotwire (Turbo/Stimulus), ViewComponent, TypeScript, Vue.js, Tailwind CSS, integración API iOS/Android.
+- **Infraestructura, Seguridad y Calidad:** Docker, AWS, Heroku, Cloudflare Workers/R2, GitHub Actions, Semaphore CI, Compuertas Automáticas de Privacidad/Calidad en CI, Sentry, RSpec, Minitest, Capybara, FactoryBot, RuboCop, Brakeman, OAuth 2.0, MFA, WebAuthn/TOTP, Rate Limiting, Code Review, Agile/Scrum, Jira.
+
+---
+
+### Educación e Idiomas
+
+- **Ingeniería de Sistemas** — Universidad del Norte, Barranquilla, Colombia (*2012 – 2016*)
+- **Idiomas:** Español (Nativo) · Inglés (Profesional / Uso laboral diario)
